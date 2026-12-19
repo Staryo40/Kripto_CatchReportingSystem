@@ -1,0 +1,11 @@
+chip,core,mhz,ram_kb,flash_kb,unit,choice,hash_variant,hash_code,hash_flash,h(24),h(32),h(40),h(48),aead_code,aead_flash,enc(32:32)
+ATmega328P,8-bit AVR,16,2,32,us,fastest,asconhashv12,rhys/o3,2200,4468,5100,5732,6364,rhys/o3,5204,3516
+ATmega328P,8-bit AVR,16,2,32,us,smallest,asconhashv12,rhys/o2,2168,4480,5120,5756,6392,rhys/os,3844,3624
+ATmega4809,8-bit AVR,16,6,48,us,fastest,asconxofv12,avr_lowsize/o3,1778,3436,3916,4396,4880,avr/o3,6264,2748
+ATmega4809,8-bit AVR,16,6,48,us,smallest,asconxofv12,avr_lowsize/o3,1778,3436,3916,4396,4880,avr_lowsize/o2,3138,2780
+SAMD21G18A,Cortex-M0+,48,32,256,cycles,fastest,asconhashv12,bi32_armv6m/o2,2296,18722,21282,23842,26402,armv6m/o1,8808,15142
+SAMD21G18A,Cortex-M0+,48,32,256,cycles,smallest,asconxofv12,armv6m_lowsize/o3,816,19033,21600,24167,26734,armv6m_lowsize/o2,1424,15524
+nRF52840,Cortex-M4,64,256,1024,cycles,fastest,asconhashv12,bi32_armv7m_small/o3,968,6239,7111,7983,8855,bi32_armv7m_small/o3,2720,5970
+nRF52840,Cortex-M4,64,256,1024,cycles,smallest,asconhashv12,armv7m_lowsize/os,688,7423,8445,9467,10498,armv7m_lowsize/os,1208,6495
+AT91SAM3X8E,Cortex-M3,84,96,512,us,fastest,asconxofv12,bi32_armv7m/o3,8892,81,92,102,113,bi32_armv7m/os,28184,77
+AT91SAM3X8E,Cortex-M3,84,96,512,us,smallest,asconhashv12,armv7m_lowsize/os,944,115,130,146,162,armv7m_lowsize/os,1508,110

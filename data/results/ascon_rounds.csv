@@ -1,0 +1,8 @@
+step,rounds
+message ID,84
+server masks,120
+KKP mask,96
+scientist masks,108
+seal,48
+(once per period) seal key,84
+total per entry,456

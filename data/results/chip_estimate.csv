@@ -1,0 +1,11 @@
+chip,core,mhz,ram_kb,code,ms_per_entry,cycles_per_entry,flash_bytes
+ATmega328P,8-bit AVR,16,2,fastest,25.18,402880,7404
+ATmega328P,8-bit AVR,16,2,smallest,25.37,405952,6012
+ATmega4809,8-bit AVR,16,6,fastest,19.38,310016,8042
+ATmega4809,8-bit AVR,16,6,smallest,19.41,310528,4916
+SAMD21G18A,Cortex-M0+,48,32,fastest,2.2,105390,11104
+SAMD21G18A,Cortex-M0+,48,32,smallest,2.23,107058,2240
+nRF52840,Cortex-M4,64,256,fastest,0.56,36158,3688
+nRF52840,Cortex-M4,64,256,smallest,0.66,42328,1896
+AT91SAM3X8E,Cortex-M3,84,96,fastest,0.47,39060,37076
+AT91SAM3X8E,Cortex-M3,84,96,smallest,0.66,55692,2452
